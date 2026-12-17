@@ -1,11 +1,14 @@
 # ReseachLLM — AI Research Assistant
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?logo=render&logoColor=white)](https://reseachllm.onrender.com)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Groq](https://img.shields.io/badge/Powered%20by-Groq-F55036)](https://groq.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A lightweight, fast AI Research Assistant web application built with **Streamlit** and the **Groq API**. Ask research questions, explore concepts, and carry out multi-turn conversations powered by Meta's Llama 3 models running on Groq's low-latency inference engine.
+
+**Live App:** [https://reseachllm.onrender.com](https://reseachllm.onrender.com)
 
 ---
 
